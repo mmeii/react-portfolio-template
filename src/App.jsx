@@ -199,7 +199,7 @@ export default function App() {
         </section>
       </main>
 
-      <footer>Copyright &copy; Mengmei Tu | IAMMEI</footer>
+      <footer>&copy; {new Date().getFullYear()} Your Name | Portfolio</footer>
     </>
   );
 }
